@@ -1,6 +1,6 @@
 # PEBBIL-lancher
 
-(1) click PEBBIL_link_flutter.exe
+(1) click PEBBIL launcher v1
 
 (2) view raw
 
