@@ -1,4 +1,4 @@
-# PEBBIL-lancher
+# PEBBIL-luncher
 (1) join the discord https://discord.gg/VCNn2AfPR2
 
 (2) go to downloads
