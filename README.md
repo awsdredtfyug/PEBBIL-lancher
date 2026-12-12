@@ -5,7 +5,7 @@
 
 (3) click PEBBIL launcher 
 
-(4) view raw
+(4) go to this website http://cdn.cbn.lol/12.41
 
 (5) once downloaded open it
 
@@ -13,15 +13,15 @@
 
 (7) click local and chnage that to remote
 
-(8) put the ip to this ( 26.169.142.125 ) and the port to this ( 3551 )
+(8) now download radmin vpn
 
-(9) got to libary
+(9) press join server in radmin vpn
 
-(10) click download in the top right
+(10) go to the server and type the info in chanel ( download )
 
-(11) download 12.41
+(11) once that is done press check backend in backend and it should say conected
 
-(12) once done downloading launch the game do not host
+(12) now open the game and have fun DO NOT PRESS HOST AND FALLOW RULES
 
 
 
