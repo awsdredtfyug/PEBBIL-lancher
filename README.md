@@ -1,26 +1,27 @@
 # PEBBIL-lancher
+(1) join the discord https://discord.gg/VCNn2AfPR2
 
-(1) click PEBBIL launcher v1
+(2) go to downloads
 
-(2) view raw
+(3) click PEBBIL launcher 
 
-(3) once downloaded open it
+(4) view raw
 
-(4) join the discord if u want helps alot
+(5) once downloaded open it
 
-(5) go to backend 
+(6) go to backend 
 
-(6) click local and chnage that to remote
+(7) click local and chnage that to remote
 
-(7) put the ip to this ( 26.169.142.125 ) and the port to this ( 3551 )
+(8) put the ip to this ( 26.169.142.125 ) and the port to this ( 3551 )
 
-(8) got to libary
+(9) got to libary
 
-(9) click download in the top right
+(10) click download in the top right
 
-(10) download 12.41
+(11) download 12.41
 
-(11) once done downloading launch the game do not host
+(12) once done downloading launch the game do not host
 
 
 
